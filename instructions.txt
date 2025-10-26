@@ -1,0 +1,26 @@
+HOW TO ADD YOUR CERTIFICATE IMAGES:
+
+1. You need to add 4 images to the "certificates" folder:
+   - niit-foundation.jpg
+   - inventeron.jpg  
+   - skillpro-plus.jpg
+   - tata-forage.jpg
+
+2. To do this:
+   a) Locate your certificate image files on your computer
+   b) Copy them to: C:\nithin-portfolio\certificates\
+   c) Rename them to match the filenames above
+
+3. The images should be:
+   - Clear and readable
+   - In JPG/JPEG or PNG format
+   - Preferably 800-1200px wide
+   - Less than 2MB each
+
+4. After adding the images, refresh your browser and click the "View Certificate" buttons again.
+
+Alternatively, if you want to test the modal functionality right now, I can create placeholder images for you temporarily.
+
+
+
+

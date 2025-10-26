@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nithin T | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">NT</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home"><i class="fas fa-home"></i><span>Home</span></a></li>
+                <li><a href="#about"><i class="fas fa-user"></i><span>About</span></a></li>
+                <li><a href="#skills"><i class="fas fa-code"></i><span>Skills</span></a></li>
+                <li><a href="#experience"><i class="fas fa-briefcase"></i><span>Experience</span></a></li>
+                <li><a href="#projects"><i class="fas fa-project-diagram"></i><span>Projects</span></a></li>
+                <li><a href="#certificates"><i class="fas fa-certificate"></i><span>Certificates</span></a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i><span>Contact</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+            <div class="gradient-orb orb-4"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Hey, I'm</span>
+                    <span class="title-name">Nithin T</span>
+                    <span class="title-role">MCA Student</span>
+                </h1>
+                <p class="hero-description">
+                    Passionate MCA student exploring the vast world of technology. Building innovative solutions 
+                    across Web Development, AI/ML, Cybersecurity, and Data Analytics. Always learning, always creating.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#" class="btn btn-secondary download-resume-btn" id="downloadResume">
+                        <i class="fas fa-download"></i>
+                        <span>Download Resume</span>
+                    </a>
+                </div>
+                <div class="hero-social">
+                    <a href="mailto:nithint015@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+918088263893" class="social-icon"><i class="fas fa-phone"></i></a>
+                    <a href="https://www.linkedin.com/in/nithintgt" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="profile-image-wrapper">
+                    <div class="profile-image-container">
+                        <img src="profile.jpg.jpeg" alt="Nithin T" class="profile-image">
+                        <div class="profile-glow"></div>
+                    </div>
+                    <div class="floating-tech tech-1">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>Web Development</span>
+                    </div>
+                    <div class="floating-tech tech-2">
+                        <i class="fas fa-brain"></i>
+                        <span>AI & ML</span>
+                    </div>
+                    <div class="floating-tech tech-3">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Cybersecurity</span>
+                    </div>
+                    <div class="floating-tech tech-4">
+                        <i class="fas fa-chart-bar"></i>
+                        <span>Data Analytics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Who I Am</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                        I'm a passionate technology enthusiast currently pursuing my Master's in Computer Applications. 
+                        I'm exploring diverse domains including Web Development, AI/ML, Cybersecurity, and Data Analytics. 
+                        My journey involves building practical projects, gaining hands-on experience through internships, 
+                        and continuously expanding my technical skills across multiple technologies.
+                    </p>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h4>MCA - CGPA: 7.44</h4>
+                                <p>BMS Institute of Technology</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-university"></i>
+                            <div>
+                                <h4>BCA - CGPA: 8.08</h4>
+                                <p>Jnana Jyothi Degree College</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Bengaluru, Karnataka</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="education-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>MCA - CGPA: 7.44</h4>
+                                <p>2024 - Present</p>
+                                <span>BMS Institute of Technology</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>BCA - CGPA: 8.08</h4>
+                                <p>2021 - 2024</p>
+                                <span>Jnana Jyothi Degree College</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>PCMC - 78.80%</h4>
+                                <p>2019 - 2021</p>
+                                <span>Jawahar Navodaya Vidyalaya</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>SSLC - 88.80%</h4>
+                                <p>2019</p>
+                                <span>SLV Vidyanikethan Public School</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Skills</span>
+                <h2 class="section-title">Technical Expertise</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">HTML/CSS</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Concepts</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">SaaS</span>
+                        <span class="skill-tag">DSA</span>
+                        <span class="skill-tag">API & SDK</span>
+                        <span class="skill-tag">Networking</span>
+                        <span class="skill-tag">OOP</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Database</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">ER Design</span>
+                        <span class="skill-tag">Schema Design</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Tools & Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">PyCharm</span>
+                        <span class="skill-tag">Postman</span>
+                        <span class="skill-tag">PowerBI</span>
+                        <span class="skill-tag">Canva</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Windsurf</span>
+                        <span class="skill-tag">Blackbox</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <h3>Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Leadership</span>
+                        <span class="skill-tag">Teamwork</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Article Writing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Experience</span>
+                <h2 class="section-title">Work & Internships</h2>
+            </div>
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="card-header">
+                        <h3>Machine Learning & AI Intern</h3>
+                        <span class="company">Inventron</span>
+                        <span class="date">Apr 2024 - May 2024</span>
+                    </div>
+                    <div class="card-body">
+                        <p>Internship focused on Machine Learning and Artificial Intelligence, 
+                        developing practical skills in AI model development and deployment.</p>
+                    </div>
+                    <div class="card-tags">
+                        <span>Machine Learning</span>
+                        <span>AI</span>
+                        <span>Data Analytics</span>
+                    </div>
+                </div>
+                <div class="experience-card featured">
+                    <div class="card-badge">Latest</div>
+                    <div class="card-header">
+                        <h3>Technical Skills Intern</h3>
+                        <span class="company">Skillpro Plus</span>
+                        <span class="date">Jun 2024 - Jul 2024</span>
+                    </div>
+                    <div class="card-body">
+                        <p>Internship based on technical skills, learned fundamentals of web 
+                        technologies including HTML/CSS and Java for modern web development.</p>
+                    </div>
+                    <div class="card-tags">
+                        <span>Web Development</span>
+                        <span>HTML/CSS</span>
+                        <span>Java</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Projects</span>
+                <h2 class="section-title">Featured Work</h2>
+            </div>
+            <div class="projects-grid-compact">
+                <div class="project-card-compact">
+                    <div class="project-icon-compact">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <div class="project-content-compact">
+                        <span class="project-category">Cybersecurity</span>
+                        <h3>Phishing Website Detection System</h3>
+                        <p>Advanced cybersecurity solution to detect and prevent phishing attacks through real-time URL analysis and threat intelligence for comprehensive web protection.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Cybersecurity</span>
+                            <span>Web Security</span>
+                            <span>Flask</span>
+                        </div>
+                    </div>
+                    <div class="project-badge working">Working</div>
+                </div>
+
+                <div class="project-card-compact">
+                    <div class="project-icon-compact">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <div class="project-content-compact">
+                        <span class="project-category">Machine Learning</span>
+                        <h3>News Article Classification</h3>
+                        <p>MERN-based web application that automatically categorizes news articles into predefined categories.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Express</span>
+                            <span>MongoDB</span>
+                            <span>ML</span>
+                        </div>
+                    </div>
+                    <div class="project-badge">89% Accuracy</div>
+                </div>
+
+                <div class="project-card-compact">
+                    <div class="project-icon-compact">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="project-content-compact">
+                        <span class="project-category">Crime Detection</span>
+                        <h3>Crime Type Detection System</h3>
+                        <p>Web application using Random Forest Classifier to predict crime types based on location and time data.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Random Forest</span>
+                            <span>Flask</span>
+                            <span>ML</span>
+                        </div>
+                    </div>
+                    <div class="project-badge">91% Accuracy</div>
+                </div>
+
+                <div class="project-card-compact featured">
+                    <div class="project-icon-compact">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="project-content-compact">
+                        <span class="project-category">AI Chatbot</span>
+                        <h3>AI Chatbot using Gemini API</h3>
+                        <p>Intelligent conversational AI chatbot built with Google's Gemini API, featuring natural language processing, context awareness, and seamless user interaction for enhanced customer support.</p>
+                        <div class="project-tech">
+                            <span>Gemini API</span>
+                            <span>React</span>
+                            <span>JavaScript</span>
+                            <span>AI/ML</span>
+                        </div>
+                    </div>
+                    <div class="project-badge">Latest</div>
+                </div>
+
+                <div class="project-card-compact">
+                    <div class="project-icon-compact">
+                        <i class="fas fa-blog"></i>
+                    </div>
+                    <div class="project-content-compact">
+                        <span class="project-category">Web Development</span>
+                        <h3>Blogging Website using MERN</h3>
+                        <p>Full-stack blogging platform with user authentication, rich text editor, comment system, and admin dashboard for content management.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>MongoDB</span>
+                            <span>Express</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-badge">Completed</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="certificates">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Certifications</span>
+                <h2 class="section-title">My Certificates</h2>
+            </div>
+            <div class="cert-grid-compact">
+                <div class="cert-card-compact">
+                    <i class="fas fa-certificate"></i>
+                    <h4>Introduction to Cybersecurity</h4>
+                    <p>Cisco Networking Academy</p>
+                </div>
+                <div class="cert-card-compact">
+                    <i class="fas fa-certificate"></i>
+                    <h4>Program in AI & Data Analytics</h4>
+                    <p>NIIT Foundation</p>
+                </div>
+                <div class="cert-card-compact">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>Cybersecurity Analyst Job Simulation</h4>
+                    <p>TATA x Forage</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Let's Work Together</h2>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities 
+                    to be part of your vision.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:nithint015@gmail.com">nithint015@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+918088263893">+91 8088263893</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Amruthahalli, Bengaluru - 560092</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="mailto:nithint015@gmail.com" class="social-btn">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="tel:+918088263893" class="social-btn">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/nithintgt" class="social-btn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <div class="form-container">
+                        <h3>Send a Message</h3>
+                        <form class="contact-form">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="Subject" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Nithin T. All rights reserved.</p>
+                <p>Built with <i class="fas fa-heart"></i> and passion for innovation</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
